@@ -1,0 +1,20 @@
+# film_rag_pipeline/requirements.txt
+# Install with: pip install -r requirements.txt
+
+# Anthropic SDK (for LLM tagging and RAG chat)
+anthropic>=0.28.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Multilingual sentence embeddings
+sentence-transformers>=2.7.0
+
+# Data handling
+pandas>=2.0.0
+openpyxl>=3.1.0        # required by pandas for .xlsx reading
+
+# Optional — only needed if you run BERTopic unsupervised clustering
+# bertopic>=0.16.0
+# umap-learn>=0.5.6
+# hdbscan>=0.8.33

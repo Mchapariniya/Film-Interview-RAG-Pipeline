@@ -1,0 +1,17 @@
+# film_rag_pipeline_ollama/requirements.txt
+# Install with: pip install -r requirements.txt
+#
+# NO API KEY REQUIRED — all LLM calls go to Ollama running locally.
+
+# HTTP client for Ollama API calls
+requests>=2.31.0
+
+# Vector store (local, no server needed)
+chromadb>=0.5.0
+
+# Multilingual sentence embeddings (runs on CPU, ~420 MB download on first use)
+sentence-transformers>=2.7.0
+
+# Data handling
+pandas>=2.0.0
+openpyxl>=3.1.0        # required by pandas for .xlsx reading
